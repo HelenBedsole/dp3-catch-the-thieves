@@ -1,0 +1,16 @@
+{
+  "request": {
+    "round_id": "prod-20261209T200000Z",
+    "events_received": 201071
+  },
+  "submitted_at": "2026-12-09T20:19:05.024804+00:00",
+  "status_code": 200,
+  "reply": {
+    "status": "received",
+    "round_id": "prod-20261209T200000Z",
+    "student_id": "nnb2pr",
+    "secs_after_eos": 5.0,
+    "on_time": true,
+    "alerts_received": 313
+  }
+}
